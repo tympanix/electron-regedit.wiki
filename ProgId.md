@@ -28,7 +28,7 @@ Used to create unique IDs for programmatic identifiers by appending it to the ``
 More : [ProgID](https://msdn.microsoft.com/en-us/library/windows/desktop/dd542719(v=vs.85).aspx)
 
 ###```friendlyAppName```, (string or bool), _optional_
-Provides a way to get a localizable name to display for an application. By default this name will be taken from the name of the executable. This name will show up in the _Open with..._ context menu when choosing your application. If set to ```true``` the value will be taken from ```app.getName()``` which is the name of your Electron application. You will only need to change this if you need to set your application name dynamically or have another good reason to deviate from your default executable name. 
+Helping option which, when set, will default all ```ShellOptions``` in the ```shell``` property to have the ```friendlyAppName``` set. The property may be overwritten individually later. For more information see [[ShellOption]]
 
 ###```hive```, (string), _optional_, default: ```Registry.HKCU```
 Used to change the hive in the windows registry in which the programmatic identifier is installed into. This defaults to the ```Registry.HKCU```constant from the [winreg](https://www.npmjs.com/package/winreg) package corresponding to ```HKEY_CURRENT_USER```. Changing the value to ```Registry.HKLM``` will install the programmatic identifier for the whole machine instead of a single user. This is however disadvised by windows guidelines why you should have a very good reason to change this.
