@@ -1,4 +1,5 @@
 # Documentation
+### [[Regedit]]
 ### [[ProgId]]
 ### [[ShellOption]]
 
