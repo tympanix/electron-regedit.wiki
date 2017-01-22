@@ -1,2 +1,2 @@
-# Welcome to the electron-regedit wiki!
+Welcome to the electron-regedit wiki
 
