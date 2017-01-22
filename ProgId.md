@@ -44,3 +44,10 @@ An array of the different actions in the context menu. This is shown when right 
 
 ###```extensions```, (string array), default: ```[]```
 An array of the file extensions associated with this programmatic identifier. The extensions are provided as strings without the leading period.
+
+# Functions
+###```install()```, returns: ```Promise```
+Installs the ```ProgId``` into the windows registry. Returns a promise whether the ```ProgId``` was successfully installed 
+
+###```uninstall()```, returns: ```Promise```
+Uninstalls the ```ProgId``` from the windows registry. Returns a promise whether the ```ProgId```` was successfully uninstalled
