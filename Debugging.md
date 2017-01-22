@@ -12,5 +12,7 @@ For squirrel applications turn on debugging as described above and execute you a
 
 # Windows Registry
 If you manually want to find the installed keys in the registry you can do so by inspecting the following keys:
-* ```HKEY_CURRENT_USER\Software\Classes\MyApplication``` where **MyApplication** is the name of your ```ProgId```
-* ```HKEY_CURRENT_USER\Software\Classes\.ext``` where **ext** is your associated file extension
+* ```HKEY_CURRENT_USER\Software\Classes\MyApplication```
+* ```HKEY_CURRENT_USER\Software\Classes\.ext```
+
+In the above **MyApplication** is the name of your ```ProgId``` and **ext** is your associated file extension
