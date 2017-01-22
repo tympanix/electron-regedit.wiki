@@ -10,7 +10,7 @@ Yes. You may have as many as you like. You may consider this if you want to have
 
 **Can I set the default application for one or more file types on the client computer?**
 
-As of Windows 7 this was changed by Microsoft to not let applications change such user preferences. This has been ensured by setting a hash in the windows registry such that only the user can change such option. The purpose of registering file types is to make it easy for the user to change the default application by letting windows know which extensions your app supports.
+As of Windows 7 this was changed by Microsoft to not let applications change such user preferences. This has been ensured by setting a hash in the windows registry which renders programs unable to force such preferences upon the user. The purpose of registering file types is to make it easy for the user to change the default application by letting windows know which extensions your app supports.
 
 **I changed the default application but the icon for the file type is not showing up?**
 
