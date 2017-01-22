@@ -41,3 +41,7 @@ Not part of the windows registry but merely a helping option to ease the use for
 
 ###```command```, (string), default: ```process.execPath```
 The command that is executed when invoking the context menu action. The command is appended the arguments from ```args```. All arguments and the ```command``` itself is enclosed in double quotes.  
+
+# Functions
+###```install()```, returns: ```Promise```
+Installs the ```ShellOptions``` into the ```ProgId``` which it is linked to. Returns a promise whether the installation was successful or not.
