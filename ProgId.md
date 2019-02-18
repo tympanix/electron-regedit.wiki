@@ -50,4 +50,4 @@ An array of the file extensions associated with this programmatic identifier. Th
 Installs the ```ProgId``` into the windows registry. Returns a promise whether the ```ProgId``` was successfully installed 
 
 ### `uninstall()`, returns: `Promise`
-Uninstalls the ```ProgId``` from the windows registry. Returns a promise whether the ```ProgId```` was successfully uninstalled
+Uninstalls the ```ProgId``` from the windows registry. Returns a promise whether the ```ProgId``` was successfully uninstalled
